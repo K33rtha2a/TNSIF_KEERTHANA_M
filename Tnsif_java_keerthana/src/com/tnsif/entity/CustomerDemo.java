@@ -14,7 +14,7 @@ public class CustomerDemo {
 		C2.setCity ("Mumbai");
 		System.out.println(C2);
 		System.out.println(C1);
-		
+		System.out.println(C2);
 
 	}
 
